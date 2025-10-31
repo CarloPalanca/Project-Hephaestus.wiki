@@ -17,7 +17,7 @@ A 600 g, 10 × 10 cm mini-sumo robot built for precision and power. It features 
 ---
 
 ## 📚 Quick Links
-- [Setup Guide](Setup-Guide)  
+- [Setup Guide](🧰-Setup-Guide---Installation)
 - [Hardware Architecture](Hardware-Architecture)  
 - [Usage and Operation](Usage-and-Operation)  
 - [Security and Safety](Security-and-Safety)  
