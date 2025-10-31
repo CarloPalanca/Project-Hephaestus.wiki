@@ -16,6 +16,7 @@ This page provides instructions for setting up and running the project.
 - Caster Wheel
 - Laser Cut Acrylic / Metal Sheet
 - 3M Nuts, Bolts, Spacers
+- 2 SG90 Servo Motors (Optional)
 
 ---
 
